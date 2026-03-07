@@ -3,7 +3,6 @@
 # from selenium.webdriver.support.ui import Select, WebDriverWait
 # from selenium.webdriver.support import expected_conditions as EC
 # import time
-# from selenium.webdriver.common.by import By
 # from selenium.webdriver.support.ui import Select
 # from selenium.webdriver.common.action_chains import ActionChains
 
@@ -64,7 +63,7 @@
 # driver.find_element('xpath','//div[@id="start"]/button').click()
 
 # wait = WebDriverWait(driver, 10)
-# element = wait.until(EC.visibility_of_element_located('xpath', '//div[@id="finish"]/h4'))
+# element = wait.until(EC.visibility_of_element_located(("xpath",'//div[@id="finish"]/h4')))
 
 
 
@@ -80,7 +79,7 @@
 # driver.find_element('xpath','//button[text()="Remove"]').click()
 
 # wait = WebDriverWait(driver,10)
-# wait.until(EC.element_to_be_clickable((By.XPATH,'//button[text()="Add"]')))
+# wait.until(EC.element_to_be_clickable(("xpath",'//button[text()="Add"]')))
 # driver.find_element('xpath','//button[text()="Add"]').click()
 
 
@@ -97,7 +96,7 @@
 # driver.find_element('xpath','//div[text()="Select Value"]').click()
 
 # wait = WebDriverWait(driver,10)
-# wait.until(EC.visibility_of_element_located((By.XPATH,'//div[text()="Group 2, option 1"]')))
+# wait.until(EC.visibility_of_element_located(("xpath",'//div[text()="Group 2, option 1"]')))
 
 # driver.find_element('xpath','//div[text()="Group 2, option 1"]').click()
 
@@ -117,7 +116,7 @@
 # driver.get("https://demoqa.com/select-menu")
 # driver.maximize_window()
 
-# element = driver.find_element(By.ID,"cars")
+# element = driver.find_element("id","cars")
 
 # driver.execute_script("arguments[0].scrollIntoView();", element)
 
@@ -146,15 +145,15 @@
 
 # ac = ActionChains(driver)
 
-# main2 = driver.find_element(By.XPATH,'//a[text()="Main Item 2"]')
+# main2 = driver.find_element("xpath",'//a[text()="Main Item 2"]')
 # ac.move_to_element(main2).perform()
 
 # wait = WebDriverWait(driver,10)
-# subsub = wait.until(EC.visibility_of_element_located((By.XPATH,'//a[text()="SUB SUB LIST »"]')))
+# subsub = wait.until(EC.visibility_of_element_located(("xpath",'//a[text()="SUB SUB LIST »"]')))
 
 # ac.move_to_element(subsub).perform()
 
-# item1 = wait.until(EC.visibility_of_element_located((By.XPATH,'//a[text()="Sub Sub Item 1"]')))
+# item1 = wait.until(EC.visibility_of_element_located(("xpath",'//a[text()="Sub Sub Item 1"]')))
 # item1.click()
 
 
@@ -169,15 +168,16 @@
 # driver.get("https://demoqa.com/droppable")
 # driver.maximize_window()
 # time.sleep(3)
+
 # ac = ActionChains(driver)
 
-# src = driver.find_element(By.ID,"draggable")
-# dest = driver.find_element(By.ID,"droppable")
+# src = driver.find_element("id","draggable")
+# dest = driver.find_element("id","droppable")
 
 # ac.drag_and_drop(src,dest).perform()
 
 # wait = WebDriverWait(driver,10)
-# text = wait.until(EC.visibility_of_element_located((By.XPATH,'//div[@id="droppable"]/p')))
+# text = wait.until(EC.visibility_of_element_located(("xpath",'//div[@id="droppable"]/p')))
 
 # print(text.text)
 
@@ -193,14 +193,14 @@
 # driver.get("https://the-internet.herokuapp.com/javascript_alerts")
 # driver.maximize_window()
 
-# driver.find_element(By.XPATH,'//button[text()="Click for JS Confirm"]').click()
+# driver.find_element("xpath",'//button[text()="Click for JS Confirm"]').click()
 
 # wait = WebDriverWait(driver,10)
 # alert = wait.until(EC.alert_is_present())
 
 # alert.accept()
 
-# result = driver.find_element(By.ID,"result").text
+# result = driver.find_element("id","result").text
 
 # print(result)
 
@@ -216,11 +216,11 @@
 # driver.get("https://the-internet.herokuapp.com/upload")
 # driver.maximize_window()
 
-# driver.find_element(By.ID,"file-upload").send_keys(r"C:\Users\KIIT\Desktop\RESUMES\Resume.pdf")
+# driver.find_element("id","file-upload").send_keys(r"C:\Users\KIIT\Desktop\RESUMES\Resume.pdf")
 
-# driver.find_element(By.ID,"file-submit").click()
+# driver.find_element("id","file-submit").click()
 
-# name = driver.find_element(By.ID,"uploaded-files").text
+# name = driver.find_element("id","uploaded-files").text
 
 # print(name)
 
@@ -231,7 +231,6 @@
 # Download any file
 # Verify the file is downloaded in the Downloads folder using Python
 # -------------------------------------------------------------
-
 
 
 
@@ -267,8 +266,6 @@
 
 
 
-
-
 # -------------------------------------------------------------
 # 14. Write the steps to read the data from excel
 # -------------------------------------------------------------
@@ -290,9 +287,6 @@
 # text : //tagname[text()='value']
 # group indexing : (xpath)[index]
 # contains : //tagname[contains(@attribute,'value')]
-
-
-
 
 
 
