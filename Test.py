@@ -47,7 +47,7 @@
 # -------------------------------------------------------------
 
 # driver.find_element('xpath','(//a[contains(text(),"Electronics")])[3]').click()
-# driver.find_element('xpath', '//img[@title="Show products in category Cell phones"]').click
+# driver.find_element('xpath', '//img[@title="Show products in category Cell phones"]').click()
 
 
 
@@ -64,6 +64,8 @@
 
 # wait = WebDriverWait(driver, 10)
 # element = wait.until(EC.visibility_of_element_located(("xpath",'//div[@id="finish"]/h4')))
+
+# print(element.text)
 
 
 
