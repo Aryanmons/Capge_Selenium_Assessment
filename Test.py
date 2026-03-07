@@ -1,16 +1,16 @@
-from selenium import webdriver
-from selenium.webdriver.common.by import By
-from selenium.webdriver.edge.options import Options
-from selenium.webdriver.support.ui import Select, WebDriverWait
-from selenium.webdriver.support import expected_conditions as EC
-import time
-from selenium.webdriver.support.ui import Select
-from selenium.webdriver.common.action_chains import ActionChains
+# from selenium import webdriver
+# from selenium.webdriver.edge.options import Options
+# from selenium.webdriver.support.ui import Select, WebDriverWait
+# from selenium.webdriver.support import expected_conditions as EC
+# import time
+# from selenium.webdriver.common.by import By
+# from selenium.webdriver.support.ui import Select
+# from selenium.webdriver.common.action_chains import ActionChains
 
-opts = Options()
-opts.add_experimental_option("detach", True)
+# opts = Options()
+# opts.add_experimental_option("detach", True)
 
-driver = webdriver.Edge(options=opts)
+# driver = webdriver.Edge(options=opts)
 
 
 # -------------------------------------------------------------
@@ -290,3 +290,14 @@ driver = webdriver.Edge(options=opts)
 # text : //tagname[text()='value']
 # group indexing : (xpath)[index]
 # contains : //tagname[contains(@attribute,'value')]
+
+
+
+
+
+
+#########################################################################################################
+
+1. Which locator is generally the fastest in Selenium?
+2. Which wait is recommended for handling dynamic elements in Selenium?
+3. Which Selenium class is used to handle dropdown listboxes?
